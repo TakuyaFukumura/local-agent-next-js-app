@@ -11,6 +11,29 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "Asia/Tokyo"
+    groups:
+      next-framework:
+        patterns:
+          - "next"
+          - "eslint-config-next"
+      tailwind:
+        patterns:
+          - "tailwindcss"
+          - "@tailwindcss/postcss"
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
+      jest:
+        patterns:
+          - "jest"
+          - "jest-environment-jsdom"
+      better-sqlite3:
+        patterns:
+          - "better-sqlite3"
+          - "@types/better-sqlite3"
     # プルリクエストの制限数
     open-pull-requests-limit: 10
     # コミットメッセージ設定
